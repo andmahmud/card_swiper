@@ -16,16 +16,16 @@ class ExampleCard extends StatelessWidget {
         child: Stack(
           fit: StackFit.expand,
           children: [
-            Image.network(
-              candidate.image,
-              fit: BoxFit.cover,
-            ),
+            Image.network(candidate.image, fit: BoxFit.cover),
             Container(
               padding: const EdgeInsets.all(20),
               alignment: Alignment.bottomLeft,
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [Colors.black.withOpacity(0.7), Colors.transparent],
+                  colors: [
+                    Colors.black.withValues(alpha: 0.7),
+                    Colors.transparent,
+                  ],
                   begin: Alignment.bottomCenter,
                   end: Alignment.topCenter,
                 ),
